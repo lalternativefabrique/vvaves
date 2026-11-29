@@ -17,9 +17,3 @@ watches:
     image_repo: rg.fr-par.scw.cloud/vvaves/migrate
     node: sklet-prod-v2
     registry_user: nologin
-  - name: vvaves-tts
-    service: tts
-    space: vvaves-production
-    image_repo: rg.fr-par.scw.cloud/vvaves/tts
-    node: sklet-prod-v2
-    registry_user: nologin
