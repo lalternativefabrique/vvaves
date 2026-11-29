@@ -15,7 +15,7 @@ services:
   app:
     image: rg.fr-par.scw.cloud/vvaves/core:20261011-1742-549a1967d442
     port: 8080
-    depends_on: [migrate, postgres, searxng, tts, nats]
+    depends_on: [migrate, postgres, searxng, nats]
     env:
       LISTEN_ADDR: ":8080"
       SPEAK_PUBLIC_URL: https://vvaves.dev
@@ -30,7 +30,6 @@ services:
       SUITE_NATS_URL: nats://nats.nats-global.internal:4222
       SUITE_NATS_USER: vvaves
       SUITE_NATS_PASSWORD: ${NATS_GLOBAL_PASSWORD}
-      PIPER_URL: http://tts:5000
       TTS_PROVIDER: mistral
       TTS_API_KEY: ${MISTRAL_API_KEY}
       TTS_MODEL: voxtral-mini-tts-latest
@@ -186,25 +185,6 @@ services:
       http: /search?q=ping&format=json
       timeout: 120s
 
-  tts:
-    image: rg.fr-par.scw.cloud/vvaves/tts:20261011-1031-d0ea6960503d
-    port: 5000
-    env:
-      LISTEN_ADDR: 0.0.0.0:5000
-      TTS_MODEL: french_24l
-      # Measured on this node, not derived: one reading runs at 1.5x real
-      # time, three at 0.75x. Two is where each listener still keeps up. The
-      # dev stack, on faster cores, holds four.
-      TTS_LIVE_SLOTS: "2"
-      TTS_BACKGROUND_SLOTS: "1"
-      RAYON_NUM_THREADS: "3"
-    volumes: ["tts-hf-cache:/home/tts/.cache/huggingface"]
-    resources:
-      cpu: "3"
-      memory: 3584M
-    ready:
-      http: /healthz
-      timeout: 600s
 
 jobs:
   nats-backup:
