@@ -13,7 +13,7 @@ registries:
 
 services:
   app:
-    image: rg.fr-par.scw.cloud/vvaves/core:20261011-1742-549a1967d442
+    image: rg.fr-par.scw.cloud/vvaves/core:20261114-1033-1d3998299e97
     port: 8080
     depends_on: [migrate, postgres, searxng, nats]
     env:
@@ -55,7 +55,7 @@ services:
       timeout: 60s
 
   web:
-    image: rg.fr-par.scw.cloud/vvaves/web:20261011-1712-37e2bc6089be
+    image: rg.fr-par.scw.cloud/vvaves/web:20261014-1638-a652b6e0b4ab
     port: 5273
     depends_on: [app]
     env:
@@ -203,7 +203,7 @@ jobs:
       AWS_DEFAULT_REGION: gra
 
   migrate:
-    image: rg.fr-par.scw.cloud/vvaves/migrate:20261011-1742-549a1967d442
+    image: rg.fr-par.scw.cloud/vvaves/migrate:20261028-1016-82b229ad8c90
     command:
       [
         "postgres://vvaves:${POSTGRES_PASSWORD}@postgres:5432/vvaves?sslmode=disable",
