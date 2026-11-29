@@ -3,17 +3,17 @@ watches:
     service: app
     space: vvaves-production
     image_repo: rg.fr-par.scw.cloud/vvaves/core
-    node: sklet-prod-v2
+    node: sklet-internal-v1
     registry_user: nologin
   - name: vvaves-web
     service: web
     space: vvaves-production
     image_repo: rg.fr-par.scw.cloud/vvaves/web
-    node: sklet-prod-v2
+    node: sklet-internal-v1
     registry_user: nologin
   - name: vvaves-migrate
     service: migrate
     space: vvaves-production
     image_repo: rg.fr-par.scw.cloud/vvaves/migrate
-    node: sklet-prod-v2
+    node: sklet-internal-v1
     registry_user: nologin

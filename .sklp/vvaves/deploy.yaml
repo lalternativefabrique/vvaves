@@ -84,6 +84,7 @@ services:
       POSTGRES_DB: vvaves
       PGDATA: /var/lib/postgresql/data
       PGBACKREST_STANZA: vvaves
+      PGBACKREST_REPO1_PATH: /pgbackrest-v4
       PGBACKREST_REPO1_S3_ENDPOINT: s3.gra.io.cloud.ovh.net
       PGBACKREST_REPO1_S3_REGION: gra
       PGBACKREST_REPO1_S3_BUCKET: vvaves-prod-backups
@@ -124,6 +125,7 @@ services:
       - vvaves-wal-spool:/var/spool/pgbackrest
     env:
       PGBACKREST_STANZA: vvaves
+      PGBACKREST_REPO1_PATH: /pgbackrest-v4
       PGHOST: postgres
       PGUSER: vvaves
       PGDATABASE: vvaves
