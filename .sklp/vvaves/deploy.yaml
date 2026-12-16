@@ -113,6 +113,7 @@ services:
     backup:
       schedule: "0 3 * * *"
       command: ["sh", "-o", "pipefail", "-c", "pg_dump -U vvaves vvaves | gzip"]
+      drill: "off"
     ready:
       log: "database system is ready to accept connections"
       timeout: 120s
@@ -153,6 +154,8 @@ services:
   nats:
     image: nats:2.12-alpine
     port: 4222
+    backup:
+      drill: "off"
     volumes: ["nats-data:/data"]
     # The existing streams live in the default account, so auth stays a plain
     # user list rather than named accounts, which would hide them.
