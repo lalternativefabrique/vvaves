@@ -1,6 +1,6 @@
 kind: deploy-root
 
-node: sklet-internal-v1
+node: sklet-internal-v2
 
 deployments:
   - space: vvaves-production
