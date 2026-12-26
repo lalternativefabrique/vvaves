@@ -24,8 +24,8 @@ importers:
         specifier: ^0.10.0
         version: 0.10.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@lalternative/auth':
-        specifier: ^2.11.0
-        version: 2.11.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^2.20.1
+        version: 2.20.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@lalternative/keys':
         specifier: 0.3.0
         version: 0.3.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -283,8 +283,8 @@ packages:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
 
-  '@lalternative/auth@2.11.0':
-    resolution: {integrity: sha512-bEFGaf0nISAlSJ2fUEeMEJ3W9fgjZ35gNGrAnL+DNSHWv8q80iV5fjMZFEd2XEa2v2+RuwIhCQXszjb25Ei6vw==}
+  '@lalternative/auth@2.20.1':
+    resolution: {integrity: sha512-vq/KQng7lEAZC4mKqd37f0Jv+S0PxT+VIgM/274CdZjbofsKYo8Sm06doCZmjQS77Y2Tc1lXh6J5tjcULXWYaw==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -298,11 +298,11 @@ packages:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
 
-  '@lalternative/nakoda-sdk-browser@0.2.0':
-    resolution: {integrity: sha512-8EstwvKiC+zZHhE8I7ZnpIFUGXIrpsd5kQts4cvXSMXlKj7EP5obyp8mJ37psI6suF+3LB2ufKLpUh+A8kRvgw==}
+  '@lalternative/nakoda-sdk-browser@0.3.1':
+    resolution: {integrity: sha512-opISTXgDkbzFcL04xX/SrDY9jyBbdjA8IstQA8bnhaenzvsnpvvv1xJ5eVkTx41Lf7ccrRzKALGFyColk5y/DA==}
 
-  '@lalternative/nakoda-sdk-react@0.2.0':
-    resolution: {integrity: sha512-C3mT+bEbn90jFaAEsTX0ngPGvGxh+r3IJrp+/SpxGOJgXcoHF+meMJRGeWQE5m8kzZC9xRZrSg2CvUK2FXBYBw==}
+  '@lalternative/nakoda-sdk-react@0.3.0':
+    resolution: {integrity: sha512-1zlNB4kK0ExdWcfTw17EqoEZV3Bz1R02fI0wc7XQdaeuojcVsF5Pj2uAua9GTTIxARLseKosFc5h4PqF+3SqkA==}
     peerDependencies:
       react: '>=18'
 
@@ -2477,10 +2477,10 @@ snapshots:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  '@lalternative/auth@2.11.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@lalternative/auth@2.20.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@lalternative/nakoda-sdk-browser': 0.2.0
-      '@lalternative/nakoda-sdk-react': 0.2.0(react@19.2.8)
+      '@lalternative/nakoda-sdk-browser': 0.3.1
+      '@lalternative/nakoda-sdk-react': 0.3.0(react@19.2.8)
       react: 19.2.8
     optionalDependencies:
       react-dom: 19.2.8(react@19.2.8)
@@ -2490,11 +2490,11 @@ snapshots:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  '@lalternative/nakoda-sdk-browser@0.2.0': {}
+  '@lalternative/nakoda-sdk-browser@0.3.1': {}
 
-  '@lalternative/nakoda-sdk-react@0.2.0(react@19.2.8)':
+  '@lalternative/nakoda-sdk-react@0.3.0(react@19.2.8)':
     dependencies:
-      '@lalternative/nakoda-sdk-browser': 0.2.0
+      '@lalternative/nakoda-sdk-browser': 0.3.1
       react: 19.2.8
 
   '@napi-rs/wasm-runtime@1.2.3(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)':
